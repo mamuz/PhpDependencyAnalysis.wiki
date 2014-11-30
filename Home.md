@@ -1,1 +1,5 @@
-Welcome to the PhpDependencyAnalysis wiki!
+1. [Introduction](https://github.com/mamuz/PhpDependencyAnalysis/wiki/1.-Introduction)
+2. [Requirements](https://github.com/mamuz/PhpDependencyAnalysis/wiki/2.-Requirements)
+3. [Configuration](https://github.com/mamuz/PhpDependencyAnalysis/wiki/3.-Configuration)
+4. [Examples](https://github.com/mamuz/PhpDependencyAnalysis/wiki/4.-Examples)
+5. [Plugins](https://github.com/mamuz/PhpDependencyAnalysis/wiki/5.-Plugins)
